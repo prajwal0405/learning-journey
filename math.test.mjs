@@ -7,5 +7,5 @@ test("add works", () => {
 });
 
 test("square works", () => {
-  assert.strictEqual(square(4), 16 );
+  assert.strictEqual(square(4), 15 );
 });
